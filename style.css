@@ -1,0 +1,177 @@
+body{
+
+    background-color: darkblue;
+
+}
+.conteiner-cabeça{
+
+    background-color: brown;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    height: 200px;
+    border-radius: 10px;
+    padding: 25px;
+    margin: auto;
+    
+}
+
+.conteiner-prdutos{
+
+    background-color: greenyellow;
+    padding: 20px;
+    width: 10%;
+
+}
+
+.produto{
+
+    background-color: orangered;
+    padding: 6px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    width: 70%;
+    height: 30px;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.conteiner-descricao-pagina >h3{
+
+    background-color: gold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 29%;
+    height: 70px;
+    margin: -240px auto;
+    padding: 15px;
+    border-radius: 30px;
+
+}
+
+.conteiner-descricao-pagina h4{
+
+    background-color: deepskyblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 23%;
+    height: 70px;
+    margin: 260px auto;
+    padding: 15px;
+    border-radius: 40px;
+
+}
+
+.conteiner-descricao-pagina p{
+
+    background-color: dimgrey;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 25%;
+    height: 70px;
+    margin: -230px auto;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+.img-logo{
+
+    background-color: deeppink;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;   
+    height: 190px;
+    margin-left: auto;
+    margin-right: 10px;
+    position: absolute;
+    top: 15px;
+    right: 5px;
+    border-radius: 15px;
+
+}
+
+.img-QR{
+
+    background-color: honeydew;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    width: 15%;
+    height: auto;
+    margin-left: auto;
+    margin-right: 15%;
+
+}
+
+.Conteiner-videos{
+
+    background-color: lightcoral;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 250px;
+    padding: 10px;
+    flex-wrap: wrap;
+    width: 80%;
+    height: 50%;
+    border-radius: 10px;
+    margin: 10px auto;
+
+}
+
+.Video-1{
+
+    background-color: azure;
+    padding: 10px;
+    border-radius: 10px;
+    width: 250px;
+    height: auto;
+
+}
+
+.Video-2{
+
+    background-color: darkgray;
+    padding: 10px;
+    border-radius: 10px;
+    width: 250px;
+    height: auto;
+
+}
+
+.Video-3{
+
+    background-color: aquamarine;
+    padding: 10px;
+    border-radius: 10px;
+    width: 300px;
+    height: 445px;
+}
+
+.conteiner-explicacao-videos{
+
+    background-color: cyan;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 25%;
+    height: auto;
+    padding: 5px;
+    margin: auto;
+    border-radius: 15px;
+
+}
+
+
+/*colocar um roda pe onde fica o QR-code e fica as parcerias ou quem produziu o site ou dar uma explicada no projeto 
