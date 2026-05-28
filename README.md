@@ -16,3 +16,4 @@ Este é um projeto focado puramente em estrutura de layout (DIVs) e CSS. Ele foi
 ### Como visualizar:
 1. Baixe o repositório.
 2. Abra o arquivo `index.html` em qualquer navegador (recomendado visualização em Desktop).
+3. Clique no link para poder ver o projeto: (https://0880-biel.github.io/Trabalhando-com-divs-html-e-css/)
